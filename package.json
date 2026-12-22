@@ -1,0 +1,8 @@
+{
+  "name": "syedibrahim333390-restaurant",
+  "version": "1.0.0",
+  "description": "Full-stack restaurant website demo using Express and SQLite",
+  "main": "server.js",
+  "scripts": {"start": "node server.js"},
+  "dependencies": {"better-sqlite3": "^11.7.0", "express": "^4.21.2"}
+}

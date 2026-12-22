@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Syedibrahim333390 Restaurant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="navbar">
+  <a class="brand" href="#"><span class="brand-mark">S</span><span>Syedibrahim<span class="gold">333390</span><small>RESTAURANT</small></span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+  <nav id="navLinks"><a href="#home">Home</a><a href="#menu">Menu</a><a href="#story">Our Story</a><a href="#contact">Contact</a></nav>
+  <button class="cart-button" id="cartOpen">Cart <span id="cartCount">0</span></button>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="hero-shade"></div><div class="hero-content reveal">
+    <p class="eyebrow">A TASTE OF SOMETHING EXTRAORDINARY</p>
+    <h1>Flavor that feels<br><em>like a celebration.</em></h1>
+    <p class="hero-copy">Discover handcrafted favorites, rich aromas, and memorable moments at our table.</p>
+    <a class="primary-button" href="#menu">Explore Our Menu <span>↗</span></a>
+    <div class="hero-note"><span class="live-dot"></span> Freshly prepared • Made with care</div>
+  </div>
+  <div class="hero-orbit"><div class="orbit-ring"></div><div class="orbit-badge">GOOD FOOD<br><b>GOOD MOOD</b></div></div>
+</section>
+<section class="section menu-section" id="menu">
+  <div class="section-heading reveal"><p class="eyebrow">THE CHEF'S SELECTION</p><h2>Our <em>signature menu</em></h2><p>Made fresh. Served with soul.</p></div>
+  <div class="filters" id="filters"><button class="filter active" data-category="All">All</button><button class="filter" data-category="Mains">Mains</button><button class="filter" data-category="Sides">Sides</button><button class="filter" data-category="Desserts">Desserts</button><button class="filter" data-category="Drinks">Drinks</button></div>
+  <div class="menu-grid" id="menuGrid"></div>
+</section>
+<section class="story-section" id="story"><div class="story-visual"><div class="story-plate">✦<span>CRAFTED<br>WITH LOVE</span>✦</div></div><div class="story-copy reveal"><p class="eyebrow">A LITTLE ABOUT US</p><h2>Every dish tells<br><em>a delicious story.</em></h2><p>We believe great food brings people together. Our menu celebrates bold flavors, thoughtful ingredients, and the joy of sharing a meal.</p><a href="#contact" class="text-link">Come say hello ↗</a></div></section>
+<section class="contact-section section" id="contact"><div class="section-heading"><p class="eyebrow">LET'S CONNECT</p><h2>Make yourself <em>at home.</em></h2><p>This is a personal demo website. Contact details can be customized.</p></div><form id="contactForm" class="contact-form"><input name="name" placeholder="Your name" required maxlength="80"><input name="email" type="email" placeholder="Email address" required maxlength="120"><textarea name="message" placeholder="Your message" required maxlength="1000"></textarea><button class="primary-button" type="submit">Send Message ↗</button><p id="contactStatus" class="status"></p></form></section>
+</main>
+<footer><a class="brand" href="#"><span class="brand-mark">S</span><span>Syedibrahim<span class="gold">333390</span><small>RESTAURANT</small></span></a><p>© <span id="year"></span> Syedibrahim333390 Restaurant · Personal demo project</p></footer>
+<div class="cart-overlay" id="cartOverlay"><aside class="cart-panel"><div class="cart-header"><h3>Your Cart</h3><button id="cartClose" class="close-button">×</button></div><div id="cartItems" class="cart-items"></div><div class="cart-total">Total <strong id="cartTotal">₹0</strong></div><form id="orderForm" class="order-form"><input name="customerName" placeholder="Your name" required maxlength="80"><input name="phone" placeholder="Phone number" required maxlength="20"><textarea name="address" placeholder="Delivery address" required maxlength="300"></textarea><button class="primary-button" type="submit">Place Demo Order</button><p class="status" id="orderStatus"></p></form></aside></div>
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body></html>
